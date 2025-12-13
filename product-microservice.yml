@@ -29,9 +29,9 @@ resilience4j:
   rate-limiter:
     instances:
       myRateLimiter:
-        limit-for-period: 5
+        limit-for-period: 2
         limit-refresh-period: 10s
-        timeout-duration: 500ms
+        timeout-duration: 0
 
   circuitbreaker:
     instances:

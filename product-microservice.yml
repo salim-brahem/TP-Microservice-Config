@@ -41,18 +41,18 @@ resilience4j:
         wait-duration-in-open-state: 10s
 
 # =========================
-# ACTUATOR / METRICS
+# ACTUATOR / METRICS (Prometheus)
 # =========================
 management:
   endpoints:
     web:
       exposure:
-        include: "*"
+        include: "*"        # expose all actuator endpoints
 
   metrics:
     export:
       prometheus:
-        enabled: true
+        enabled: true      # enable Prometheus export
 
   tracing:
     sampling:
